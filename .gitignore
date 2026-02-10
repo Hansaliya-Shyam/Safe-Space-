@@ -1,0 +1,4 @@
+Controller/*.json
+*.env
+vendor/
+node_modules/
